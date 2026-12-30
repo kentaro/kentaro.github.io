@@ -34,13 +34,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="meta">
-          <span>
-            © {year} {SITE_NAME}
-            {' · '}
-            <a href="/policy/" style={{ color: 'inherit' }}>プライバシーポリシー</a>
-            {' / '}
-            <a href="/terms/" style={{ color: 'inherit' }}>利用規約</a>
-          </span>
+          <span>© {year} {SITE_NAME}</span>
           <Link href="/">ホームへ戻る ↑</Link>
         </div>
       </div>

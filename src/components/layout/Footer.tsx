@@ -21,6 +21,8 @@ export default function Footer() {
               <p><Link href="/music">音楽</Link></p>
               <p><Link href="/photo">写真</Link></p>
               <p><Link href="/podcast">音声</Link></p>
+              <p><a href="/policy/">プライバシーポリシー</a></p>
+              <p><a href="/terms/">利用規約</a></p>
             </div>
           </nav>
           <div>
